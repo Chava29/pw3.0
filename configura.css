@@ -1,107 +1,67 @@
-/* General */
+/* Configuración básica del body */
 body {
+    font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    font-family: 'Arial', sans-serif;
-    background: #121212;
-    color: #f0f0f0;
-    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
   }
   
-  /* Header */
+  /* Estilo para el header */
   header {
-    background: linear-gradient(135deg, #ff0072, #ff6f00);
-    padding: 40px 20px;
+    background-color: #333;
+    color: white;
+    padding: 20px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-    border-bottom: 2px solid #ff6f00;
   }
   
   header h1 {
-    font-size: 4rem;
-    color: white;
-    text-transform: uppercase;
-    letter-spacing: 5px;
-    text-shadow: 2px 2px 8px rgba(0, 255, 255, 0.6);
     margin: 0;
-    animation: glowing 1.5s ease-in-out infinite alternate;
   }
   
-  /* Navbar */
+  /* Estilo para el nav */
   nav {
-    background: #2b2b2b;
-    padding: 20px 0;
+    background-color: #9861c5;
+    padding: 15px;
     display: flex;
-    justify-content: center;
-    gap: 40px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-    position: sticky;
-    top: 0;
-    z-index: 10;
+    justify-content: space-around;
+    align-items: center;
   }
   
   nav a {
-    color: #00d4ff;
     text-decoration: none;
-    font-size: 20px;
-    padding: 12px 30px;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    border: 2px solid transparent;
+    color: white;
+    font-size: 18px;
+    transition: background-color 0.3s;
+    padding: 10px 15px;
     border-radius: 5px;
-    transition: all 0.3s ease;
   }
   
   nav a:hover {
-    background-color: #00d4ff;
-    color: #121212;
-    border: 2px solid #00d4ff;
-    box-shadow: 0 0 10px rgba(0, 212, 255, 0.7);
+    background-color: #79ac6f;
   }
   
-  /* Section */
+  /* Estilo para el iframe */
   section {
-    padding: 40px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 80vh;
-    background: #333;
-    border-top: 3px solid #ff6f00;
-    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    background-color: white;
   }
   
   iframe {
-    width: 80%;
-    height: 80%;
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+    width: 100%;
+    height: 600px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
   }
   
-  /* Footer */
+  /* Estilo para el footer */
   footer {
-    background-color: #2b2b2b;
-    color: #f0f0f0;
-    padding: 20px;
     text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
     position: fixed;
     width: 100%;
     bottom: 0;
-    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.4);
   }
   
-  footer p {
-    margin: 0;
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-  }
-  
-  /* Glowing Effects */
-  @keyframes glowing {
-    0% { text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 30px #00d4ff; }
-    50% { text-shadow: 0 0 30px #00d4ff, 0 0 40px #00d4ff, 0 0 50px #00d4ff; }
-    100% { text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 30px #00d4ff; }
-  }
-      
